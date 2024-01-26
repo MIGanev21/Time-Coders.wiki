@@ -1,0 +1,1 @@
+The application has 3 options, when you run it. It has a menu login option, how to get your id button, and to quit the app. Firstly you have to get your id from the python app, then from the login page you sign in with the id you got previously. If you login successfully, you can either deposit, withdraw or set up your digital will.
